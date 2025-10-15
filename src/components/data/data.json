@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1",
+    "question": "What is the capital of Australia?",
+    "answer": "Canberra"
+  },
+  {
+    "id": "2",
+    "question": "Who wrote the play 'Romeo and Juliet'?",
+    "answer": "William Shakespeare"
+  },
+  {
+    "id": "3",
+    "question": "What is the boiling point of water at sea level?",
+    "answer": "100°C (212°F)"
+  },
+  {
+    "id": "4",
+    "question": "What is the smallest prime number?",
+    "answer": "2"
+  },
+  {
+    "id": "5",
+    "question": "Which planet is known as the Red Planet?",
+    "answer": "Mars"
+  }
+]

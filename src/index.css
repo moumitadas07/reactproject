@@ -1,0 +1,267 @@
+*{
+  margin:0;
+  padding:0;
+}
+.Navbar {
+    display: flex;
+    justify-content: space-between;
+}
+ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+ul {
+    gap: 40px;
+    margin: 40px;
+    text-decoration: none;
+    font-size: 20px;
+}
+a{
+  text-decoration: none;
+  color:rgb(1, 1, 41);
+}
+.logo{
+  height: 60%;
+}
+.Home-slider img{
+  object-fit: cover;
+  width:100%;
+}
+ul li a{
+    text-decoration: none;
+    color:rgb(20, 19, 19);
+}
+.row{
+    margin-left:50px;
+    display:flex;
+}
+.row img{
+    border-radius: 10px;
+    width:700px;
+    height:700px;
+}
+.row .text-content{
+    margin-left:50px;
+}
+h2{
+    font-size: 52px;
+}
+p{
+    font-size: 20px;
+}
+form {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="phone"],
+input[type="number"],
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+.btn{
+  background-color: #007bff;
+  color: #fff;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+button[type="submit"] {
+  background-color: #007bff;
+  color: #fff;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+button[type="submit"]:hover {
+  background-color: #0056b3;
+  align-items:end;
+}
+footer{
+    display:flex;
+    background-color: #302f2f;
+    color:white;
+    padding: 40px;
+}
+footer a{
+    color:rgb(255, 255, 255);
+    text-decoration: none;
+}
+footer img{
+    width:200px;
+    background-color: white;
+}
+.rows{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 80px;
+}
+.accordion {
+  width: 60%;
+  margin: 40px auto; /* center and add spacing */
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  background-color: #fff;
+  color:#302f2f;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.accordion-item {
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+  font-size: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.accordion-item:hover {
+  background-color: #000;
+  color:#fff;
+}
+
+.accordion-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 600;
+}
+.accordion-grid div:last-child {
+  font-size: 24px;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  border-radius: 50%;
+  background-color: #007BFF;
+  color: white;
+  line-height: 30px;
+  transition: background-color 0.3s;
+}
+.accordion-grid div:last-child:hover {
+  background-color: #0056b3;
+}
+.active-btn {
+  background-color: #dc3545 !important; /* red for active */
+}
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 20px; /* space between items */
+  padding: 20px;
+}
+.posts-content {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.posts-content img {
+  max-width: 100%;
+  height: 300px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+.learn-more-button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+.learn-more-button:hover {
+  background-color: #0056b3;
+}
+.contact-wrap {
+  display: flex;
+  flex-wrap: wrap; /* makes it responsive on smaller screens */
+  gap: 2rem;
+  justify-content: space-between;
+}
+.contact-form, .contact-info {
+  flex: 1 1 45%; /* take up ~45% each, leaving gap */
+  box-sizing: border-box;
+}
+/* Optional styling */
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  width: 100%;
+  border: 1px solid #ccc;
+}
+.contact-form button {
+  padding: 10px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.contact-info {
+  background-color: #f9f9f9;
+  padding: 20px;
+  margin-top: 100px;
+}
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;   
+  flex-direction: column;           /* Make list horizontal */
+  gap: 2rem;                  /* Space between list items */
+  flex-wrap: wrap;            /* Allows wrapping on smaller screens */
+}
+.contact-list li {
+  flex: 1 1 200px;            /* Set min width and allow flexibility */
+}
+.contact-list h5 {
+  margin: 0 0 0.5rem;
+}
+.contact-list p {
+  margin: 0;
+}
+.contact-info ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+
